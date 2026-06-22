@@ -1,0 +1,41 @@
+{
+  "symbol": [
+    "NQ_GAMMA_FLIP",
+    "NQ_CALL_WALL",
+    "NQ_PUT_SUPPORT",
+    "NQ_GX1",
+    "NQ_GX2",
+    "NQ_GX3",
+    "NQ_GX4",
+    "NQ_GX5",
+    "NQ_HVL",
+    "NQ_1D_MAX",
+    "NQ_1D_MIN"
+  ],
+  "description": [
+    "DataFirst NQ Gamma Flip (zero-gamma)",
+    "DataFirst NQ Call Wall / resistance",
+    "DataFirst NQ Put Support / wall",
+    "DataFirst NQ gamma magnet rank 1",
+    "DataFirst NQ gamma magnet rank 2",
+    "DataFirst NQ gamma magnet rank 3",
+    "DataFirst NQ gamma magnet rank 4",
+    "DataFirst NQ gamma magnet rank 5",
+    "DataFirst NQ high-volume level / regime divider",
+    "DataFirst NQ 1-day expected-move max",
+    "DataFirst NQ 1-day expected-move min"
+  ],
+  "pricescale": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ]
+}
