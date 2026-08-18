@@ -10,6 +10,9 @@ microstructure is never published.
 
 **Constraints:** 5 PR-merges/day · <=30 min ingest · 6000-symbol cap · 3-mo inactivity disables.
 
+**Last republished:** 2026-08-18 — clock-reset for TradingView Pine Seeds
+(3-month inactivity disable). No new symbols. No CSV value changes.
+
 > QuantData-TOS note: published values are *derived* GEX wall levels (widely published,
 > low-IP), not raw vendor option data. Low risk, documented for diligence.
 
